@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>AI Dashboard</h2>
+    <p>Control Panel</p>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <!-- Status Card -->
+    <div class="card">
+      <h3>Status</h3>
+      <p id="status" class="status running">Running</p>
+      <button onclick="changeStatus()">Start / Stop</button>
+    </div>
+
+    <!-- Logs Card -->
+    <div class="card">
+      <h3>Logs</h3>
+      <ul id="logs"></ul>
+    </div>
+
+    <!-- Chart Card -->
+    <div class="card">
+      <h3>Analytics</h3>
+      <canvas id="myChart"></canvas>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
